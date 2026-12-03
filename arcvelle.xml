@@ -81,6 +81,7 @@
   <project path="manifest" name="manifest" remote="arcvelle" />
 
   <!-- Packages -->
+  <project path="packages/apps/aptxals" name="android_packages_apps_aptxals" remote="arcvelle" />
   <remove-project name="platform/packages/apps/Car/Settings" />
   <project path="packages/apps/Car/Settings" name="android_packages_apps_Car_Settings" remote="arcvelle" />
   <remove-project name="platform/packages/apps/ContactsPicker" />
