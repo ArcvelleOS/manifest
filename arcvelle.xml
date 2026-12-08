@@ -148,6 +148,8 @@
   <project path="system/update_engine" name="android_system_update_engine" remote="arcvelle" />
   <remove-project name="platform/system/vold" />
   <project path="system/vold" name="android_system_vold" remote="arcvelle" />
+  <remove-project name="platform/system/zygote" />
+  <project path="system/zygote" name="android_system_zygote" remote="arcvelle" />
 
   <!-- Vendor -->
   <project path="vendor/aospa" name="android_vendor_aospa" remote="arcvelle">
